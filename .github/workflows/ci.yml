@@ -1,0 +1,98 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+env:
+  DB_HOST: 127.0.0.1
+  DB_PORT: 3306
+  DB_USER: ucmreads
+  DB_PASSWORD: ci-password
+  DB_NAME: ucmreads_db
+  DB_NAME_TEST: ucmreads_test
+  SEED_DEMO_PASSWORD: ci-demo-password
+
+jobs:
+  quality:
+    name: quality (lint + secretos + dependencias)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - name: Escaneo de secretos (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Dependencias sin vulnerabilidades altas
+        run: npm audit --omit=dev --audit-level=high
+
+  tests:
+    name: tests (unitarias, aceptación, seguridad)
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_DATABASE: ucmreads_test
+          MYSQL_USER: ucmreads
+          MYSQL_PASSWORD: ci-password
+          MYSQL_ROOT_PASSWORD: ci-root
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -pci-root --silent"
+          --health-interval=5s --health-timeout=3s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Usuario de pruebas con mysql_native_password
+        run: mysql -h 127.0.0.1 -uroot -pci-root -e "ALTER USER 'ucmreads'@'%' IDENTIFIED WITH mysql_native_password BY 'ci-password'; GRANT ALL ON ucmreads_db.* TO 'ucmreads'@'%'; FLUSH PRIVILEGES;"
+      - name: Pruebas (excepto regresión)
+        run: npx jest --runInBand --testPathIgnorePatterns tests/regression
+      - name: Build y arranque contra MySQL (humo)
+        run: |
+          npm run setup
+          PORT=3000 node server.js &
+          for i in $(seq 1 20); do curl -fs http://localhost:3000/api/health && break; sleep 1; done
+          curl -fs "http://localhost:3000/api/v1/libros?q=Clean%20Code" | grep -q '"total":1'
+
+  regression:
+    name: regression (REG-01 a REG-06)
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_DATABASE: ucmreads_test
+          MYSQL_USER: ucmreads
+          MYSQL_PASSWORD: ci-password
+          MYSQL_ROOT_PASSWORD: ci-root
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -uroot -pci-root --silent"
+          --health-interval=5s --health-timeout=3s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: mysql -h 127.0.0.1 -uroot -pci-root -e "ALTER USER 'ucmreads'@'%' IDENTIFIED WITH mysql_native_password BY 'ci-password'; FLUSH PRIVILEGES;"
+      - run: npm run test:regression

@@ -1,0 +1,3016 @@
+{
+  "_nota": "Datos ficticios de demostración generados desde el dump del Inc. 1. Metadatos bibliográficos referenciales: verificar con SIBIB antes de uso real.",
+  "carreras": [
+    {
+      "id": 1,
+      "nombre": "Ingeniería Civil Electrónica"
+    },
+    {
+      "id": 2,
+      "nombre": "Ingeniería Civil Informática"
+    }
+  ],
+  "asignaturas": [
+    {
+      "codigo": "CFG-1",
+      "nombre": "Certificación I"
+    },
+    {
+      "codigo": "CFG-2",
+      "nombre": "Certificación II"
+    },
+    {
+      "codigo": "CFG-3",
+      "nombre": "Certificación III"
+    },
+    {
+      "codigo": "ICE111",
+      "nombre": "Álgebra"
+    },
+    {
+      "codigo": "ICE112",
+      "nombre": "Cálculo I"
+    },
+    {
+      "codigo": "ICE113",
+      "nombre": "Comunicación en Ingeniería"
+    },
+    {
+      "codigo": "ICE114",
+      "nombre": "Introducción a la Ingeniería"
+    },
+    {
+      "codigo": "ICE121",
+      "nombre": "Álgebra Lineal"
+    },
+    {
+      "codigo": "ICE122",
+      "nombre": "Cálculo II"
+    },
+    {
+      "codigo": "ICE123",
+      "nombre": "Química"
+    },
+    {
+      "codigo": "ICE124",
+      "nombre": "Programación Aplicada a la Resolución de Problemas de Ingeniería Civil Electrónica"
+    },
+    {
+      "codigo": "ICE211",
+      "nombre": "Cálculo III"
+    },
+    {
+      "codigo": "ICE212",
+      "nombre": "Física I"
+    },
+    {
+      "codigo": "ICE213",
+      "nombre": "Probabilidades y Estadística"
+    },
+    {
+      "codigo": "ICE214",
+      "nombre": "Programación"
+    },
+    {
+      "codigo": "ICE221",
+      "nombre": "Ecuaciones Diferenciales"
+    },
+    {
+      "codigo": "ICE222",
+      "nombre": "Física II"
+    },
+    {
+      "codigo": "ICE223",
+      "nombre": "Comportamiento en la Ingeniería Civil Electrónica"
+    },
+    {
+      "codigo": "ICE224",
+      "nombre": "Módulo Integrador de Ciencias Básicas"
+    },
+    {
+      "codigo": "ICE311",
+      "nombre": "Termodinámica"
+    },
+    {
+      "codigo": "ICE312",
+      "nombre": "Electromagnetismo"
+    },
+    {
+      "codigo": "ICE313",
+      "nombre": "Teoría de Circuitos I"
+    },
+    {
+      "codigo": "ICE314",
+      "nombre": "Dispositivos Semiconductores"
+    },
+    {
+      "codigo": "ICE321",
+      "nombre": "Sistemas Lineales Dinámicos"
+    },
+    {
+      "codigo": "ICE322",
+      "nombre": "Teoría de Circuitos II"
+    },
+    {
+      "codigo": "ICE323",
+      "nombre": "Circuitos Digitales"
+    },
+    {
+      "codigo": "ICE324",
+      "nombre": "Optimización"
+    },
+    {
+      "codigo": "ICE325",
+      "nombre": "Cálculo Numérico"
+    },
+    {
+      "codigo": "ICE411",
+      "nombre": "Sistemas de Control I"
+    },
+    {
+      "codigo": "ICE412",
+      "nombre": "Laboratorio de Circuitos"
+    },
+    {
+      "codigo": "ICE413",
+      "nombre": "Procesamiento Digital de Señales"
+    },
+    {
+      "codigo": "ICE414",
+      "nombre": "Sistemas de Comunicaciones"
+    },
+    {
+      "codigo": "ICE415",
+      "nombre": "Metodología de la Investigación"
+    },
+    {
+      "codigo": "ICE421",
+      "nombre": "Sistemas de Control II"
+    },
+    {
+      "codigo": "ICE422",
+      "nombre": "Laboratorio de Circuitos Digitales"
+    },
+    {
+      "codigo": "ICE423",
+      "nombre": "Arquitectura de Computadores"
+    },
+    {
+      "codigo": "ICE424",
+      "nombre": "Networking I"
+    },
+    {
+      "codigo": "ICE425",
+      "nombre": "Módulo Integrador Licenciatura (Práctica 1: Inicial)"
+    },
+    {
+      "codigo": "ICE426",
+      "nombre": "Certificación I"
+    },
+    {
+      "codigo": "ICE511",
+      "nombre": "Laboratorio de Control de Procesos"
+    },
+    {
+      "codigo": "ICE512",
+      "nombre": "Circuitos Microcomputarizados"
+    },
+    {
+      "codigo": "ICE513",
+      "nombre": "Economía"
+    },
+    {
+      "codigo": "ICE514",
+      "nombre": "Networking II"
+    },
+    {
+      "codigo": "ICE515",
+      "nombre": "Sistemas Operativos"
+    },
+    {
+      "codigo": "ICE516",
+      "nombre": "Certificación II"
+    },
+    {
+      "codigo": "ICE521",
+      "nombre": "Electrónica de Potencia"
+    },
+    {
+      "codigo": "ICE522",
+      "nombre": "Electivo"
+    },
+    {
+      "codigo": "ICE523",
+      "nombre": "Electivo"
+    },
+    {
+      "codigo": "ICE524",
+      "nombre": "Formulación y Evaluación de Proyectos"
+    },
+    {
+      "codigo": "ICE525",
+      "nombre": "Seguridad en Telecomunicaciones"
+    },
+    {
+      "codigo": "ICE526",
+      "nombre": "Certificación III"
+    },
+    {
+      "codigo": "ICE611",
+      "nombre": "Electivo"
+    },
+    {
+      "codigo": "ICE612",
+      "nombre": "Electivo"
+    },
+    {
+      "codigo": "ICE613",
+      "nombre": "Módulo Integrador Formación Profesional (Práctica 2: Profesional)"
+    },
+    {
+      "codigo": "IFG-100",
+      "nombre": "Inglés I"
+    },
+    {
+      "codigo": "IFG-200",
+      "nombre": "Inglés II"
+    },
+    {
+      "codigo": "IFG-300",
+      "nombre": "Inglés III"
+    },
+    {
+      "codigo": "INF-111",
+      "nombre": "Álgebra I"
+    },
+    {
+      "codigo": "INF-112",
+      "nombre": "Cálculo I"
+    },
+    {
+      "codigo": "INF-113",
+      "nombre": "Int a la Computación"
+    },
+    {
+      "codigo": "INF-114",
+      "nombre": "Int a la Ingeniería"
+    },
+    {
+      "codigo": "INF-121",
+      "nombre": "Álgebra II"
+    },
+    {
+      "codigo": "INF-122",
+      "nombre": "Cálculo II"
+    },
+    {
+      "codigo": "INF-123",
+      "nombre": "Programación"
+    },
+    {
+      "codigo": "INF-124",
+      "nombre": "Compr. Lect y Prod. Texto"
+    },
+    {
+      "codigo": "INF-211",
+      "nombre": "Física I"
+    },
+    {
+      "codigo": "INF-212",
+      "nombre": "Cálculo III"
+    },
+    {
+      "codigo": "INF-213",
+      "nombre": "Estructuras de Datos"
+    },
+    {
+      "codigo": "INF-214",
+      "nombre": "Expr. Oral en Ingeniería"
+    },
+    {
+      "codigo": "INF-215",
+      "nombre": "Circuitos Digitales"
+    },
+    {
+      "codigo": "INF-221",
+      "nombre": "Física II"
+    },
+    {
+      "codigo": "INF-222",
+      "nombre": "Ecuaciones Diferenciales"
+    },
+    {
+      "codigo": "INF-223",
+      "nombre": "Programación Avanzada"
+    },
+    {
+      "codigo": "INF-224",
+      "nombre": "Lógica para Cs de la Comp."
+    },
+    {
+      "codigo": "INF-225",
+      "nombre": "Arquitectura de Computadores"
+    },
+    {
+      "codigo": "INF-226",
+      "nombre": "Módulo Int. Cs. Básicas"
+    },
+    {
+      "codigo": "INF-311",
+      "nombre": "Física III"
+    },
+    {
+      "codigo": "INF-312",
+      "nombre": "Inferencia Estadística"
+    },
+    {
+      "codigo": "INF-313",
+      "nombre": "Estructuras Discretas"
+    },
+    {
+      "codigo": "INF-314",
+      "nombre": "Modelamiento de Datos"
+    },
+    {
+      "codigo": "INF-315",
+      "nombre": "Taller de Circuitos Dig."
+    },
+    {
+      "codigo": "INF-321",
+      "nombre": "Computación Numérica"
+    },
+    {
+      "codigo": "INF-322",
+      "nombre": "Investigación de Operaciones"
+    },
+    {
+      "codigo": "INF-323",
+      "nombre": "Teoría de la Computación"
+    },
+    {
+      "codigo": "INF-324",
+      "nombre": "Base de Datos"
+    },
+    {
+      "codigo": "INF-325",
+      "nombre": "Sistemas Operativos"
+    },
+    {
+      "codigo": "INF-411",
+      "nombre": "Metodología de la Investigación"
+    },
+    {
+      "codigo": "INF-412",
+      "nombre": "Economía"
+    },
+    {
+      "codigo": "INF-413",
+      "nombre": "Diseño y Análisis de Algoritmos"
+    },
+    {
+      "codigo": "INF-414",
+      "nombre": "Sistemas de Información"
+    },
+    {
+      "codigo": "INF-415",
+      "nombre": "Comunicación de Datos y Redes"
+    },
+    {
+      "codigo": "INF-421",
+      "nombre": "Mód. Int. de Licenciatura"
+    },
+    {
+      "codigo": "INF-422",
+      "nombre": "Contabilidad y Finanzas"
+    },
+    {
+      "codigo": "INF-423",
+      "nombre": "Inteligencia Artificial"
+    },
+    {
+      "codigo": "INF-424",
+      "nombre": "Ingeniería de SW I"
+    },
+    {
+      "codigo": "INF-425",
+      "nombre": "Redes Avanzadas"
+    },
+    {
+      "codigo": "INF-511",
+      "nombre": "Form. y Eval. de Proy. Informáticos"
+    },
+    {
+      "codigo": "INF-512",
+      "nombre": "Gestión Informática I"
+    },
+    {
+      "codigo": "INF-513",
+      "nombre": "Calidad y Prod. de Software"
+    },
+    {
+      "codigo": "INF-514",
+      "nombre": "Ingeniería de SW II"
+    },
+    {
+      "codigo": "INF-515",
+      "nombre": "Sistemas Distribuidos"
+    },
+    {
+      "codigo": "INF-521",
+      "nombre": "Recursos Humanos y Legislación"
+    },
+    {
+      "codigo": "INF-522",
+      "nombre": "Gestión Informática II"
+    },
+    {
+      "codigo": "INF-523",
+      "nombre": "Electivo I"
+    },
+    {
+      "codigo": "INF-524",
+      "nombre": "Taller de Des. de Software"
+    },
+    {
+      "codigo": "INF-525",
+      "nombre": "Seguridad de la Inf."
+    },
+    {
+      "codigo": "INF-611",
+      "nombre": "Electivo II"
+    },
+    {
+      "codigo": "INF-612",
+      "nombre": "Electivo III"
+    },
+    {
+      "codigo": "INF-613",
+      "nombre": "Módulo Integrador Formación Profesional"
+    },
+    {
+      "codigo": "MFG-114",
+      "nombre": "Introducción a la Fe"
+    },
+    {
+      "codigo": "MFG-216",
+      "nombre": "Ética Cristiana"
+    }
+  ],
+  "carrera_asignatura": [
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "CFG-1",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "CFG-2",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "CFG-3",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE111",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE112",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE113",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE114",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "IFG-100",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE121",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE122",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE123",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE124",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "IFG-200",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE211",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE212",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE213",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE214",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "IFG-300",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE221",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE222",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE223",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE224",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE311",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE312",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE313",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE314",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "MFG-114",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE321",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE322",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE323",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE324",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE325",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "MFG-216",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE411",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE412",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE413",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE414",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE415",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE421",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE422",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE423",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE424",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE425",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE426",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE511",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE512",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE513",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE514",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE515",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE516",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE521",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE522",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE523",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE524",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE525",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE526",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE611",
+      "semestre": "XI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE612",
+      "semestre": "XI"
+    },
+    {
+      "carrera_id": 1,
+      "asignatura_codigo": "ICE613",
+      "semestre": "XI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "IFG-100",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "IFG-200",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "IFG-300",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-111",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-112",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-113",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-114",
+      "semestre": "I"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-121",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-122",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-123",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-124",
+      "semestre": "II"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-211",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-212",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-213",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-214",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-215",
+      "semestre": "III"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-221",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-222",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-223",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-224",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-225",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-226",
+      "semestre": "IV"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-311",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-312",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-313",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-314",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-315",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-321",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-322",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-323",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-324",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-325",
+      "semestre": "VI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-411",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-412",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-413",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-414",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-415",
+      "semestre": "VII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-421",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-422",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-423",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-424",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-425",
+      "semestre": "VIII"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-511",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-512",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-513",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-514",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-515",
+      "semestre": "IX"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-521",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-522",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-523",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-524",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-525",
+      "semestre": "X"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-611",
+      "semestre": "XI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-612",
+      "semestre": "XI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "INF-613",
+      "semestre": "XI"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "MFG-114",
+      "semestre": "V"
+    },
+    {
+      "carrera_id": 2,
+      "asignatura_codigo": "MFG-216",
+      "semestre": "VI"
+    }
+  ],
+  "libros": [
+    {
+      "id": 1,
+      "titulo": "Introduction to the Theory of Computation",
+      "autor": "Michael Sipser",
+      "isbn": "9781133187790",
+      "editorial": "Cengage Learning",
+      "edicion": "3.ª",
+      "anio": 2012
+    },
+    {
+      "id": 2,
+      "titulo": "Cómo Programar en C++",
+      "autor": "Harvey Deitel & Paul Deitel",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 3,
+      "titulo": "Data Structures and Algorithms in Java",
+      "autor": "Robert Lafore",
+      "isbn": "9780672324536",
+      "editorial": "Sams Publishing",
+      "edicion": "2.ª",
+      "anio": 2002
+    },
+    {
+      "id": 4,
+      "titulo": "Design Patterns: Elements of Reusable Object-Oriented Software",
+      "autor": "Erich Gamma & Gang of Four",
+      "isbn": "9780201633610",
+      "editorial": "Addison-Wesley",
+      "edicion": "1.ª",
+      "anio": 1994
+    },
+    {
+      "id": 5,
+      "titulo": "Organización y Arquitectura de Computadores",
+      "autor": "William Stallings",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 6,
+      "titulo": "Sistemas Operativos Modernos",
+      "autor": "Andrew S. Tanenbaum",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 7,
+      "titulo": "Software Engineering",
+      "autor": "Ian Sommerville",
+      "isbn": "9780133943030",
+      "editorial": "Pearson",
+      "edicion": "10.ª",
+      "anio": 2015
+    },
+    {
+      "id": 8,
+      "titulo": "Agile Software Development, Principles, Patterns, and Practices",
+      "autor": "Robert C. Martin",
+      "isbn": "9780135974445",
+      "editorial": "Prentice Hall",
+      "edicion": "1.ª",
+      "anio": 2002
+    },
+    {
+      "id": 9,
+      "titulo": "Clean Code: A Handbook of Agile Software Craftsmanship",
+      "autor": "Robert C. Martin",
+      "isbn": "9780132350884",
+      "editorial": "Prentice Hall",
+      "edicion": "1.ª",
+      "anio": 2008
+    },
+    {
+      "id": 10,
+      "titulo": "Cryptography and Network Security",
+      "autor": "William Stallings",
+      "isbn": "9780134444284",
+      "editorial": "Pearson",
+      "edicion": "7.ª",
+      "anio": 2016
+    },
+    {
+      "id": 11,
+      "titulo": "Física para Ciencias e Ingeniería",
+      "autor": "Raymond Serway",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 12,
+      "titulo": "Probabilidad y Estadística para Ingeniería y Ciencias",
+      "autor": "Ronald Walpole",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 13,
+      "titulo": "El Modelo Enidad-Relación y Normalización",
+      "autor": "Thomas Connolly",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 14,
+      "titulo": "Fundamentos de Sistemas de Bases de Datos",
+      "autor": "Ramez Elmasri & Shamkant Navathe",
+      "isbn": "9788478290857",
+      "editorial": "Pearson Addison-Wesley",
+      "edicion": "5.ª",
+      "anio": 2007
+    },
+    {
+      "id": 15,
+      "titulo": "Sistemas de Información Gerencial",
+      "autor": "Kenneth C. Laudon",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 16,
+      "titulo": "Machine Learning",
+      "autor": "Tom Mitchell",
+      "isbn": "9780070428072",
+      "editorial": "McGraw-Hill",
+      "edicion": "1.ª",
+      "anio": 1997
+    },
+    {
+      "id": 17,
+      "titulo": "ITIL Foundation: ITIL 4 Edition",
+      "autor": "AXELOS",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 18,
+      "titulo": "CMMI: Guidelines for Process Integration and Product Improvement",
+      "autor": "Mary Beth Chrissis",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 19,
+      "titulo": "Distributed Systems: Principles and Paradigms",
+      "autor": "Andrew S. Tanenbaum & Maarten Van Steen",
+      "isbn": "9780132392273",
+      "editorial": "Pearson Prentice Hall",
+      "edicion": "2.ª",
+      "anio": 2007
+    },
+    {
+      "id": 20,
+      "titulo": "COBIT 2019 Framework: Governance and Management Objectives",
+      "autor": "ISACA",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 25,
+      "titulo": "Fundamentos de Álgebra Superior",
+      "autor": "A. Rojo",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 26,
+      "titulo": "Cálculo de Una Variable (Ed. 12)",
+      "autor": "George B. Thomas",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 27,
+      "titulo": "Comunicación Efectiva para Ingenieros",
+      "autor": "M. Cisneros",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 28,
+      "titulo": "Introducción a la Ingeniería Electrónica",
+      "autor": "J. Dorf",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 29,
+      "titulo": "English for Engineering Students",
+      "autor": "T. F. Riley",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 30,
+      "titulo": "Álgebra Lineal y sus Aplicaciones",
+      "autor": "David C. Lay",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 31,
+      "titulo": "Cálculo Vectorial",
+      "autor": "Jerrold E. Marsden",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 32,
+      "titulo": "Química la Ciencia Central",
+      "autor": "Theodore L. Brown",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 33,
+      "titulo": "Programación en C y C++",
+      "autor": "Harvey M. Deitel",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 34,
+      "titulo": "Technical English Grammar",
+      "autor": "R. Murphy",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 35,
+      "titulo": "Cálculo Trascendentes Tempranas",
+      "autor": "James Stewart",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 36,
+      "titulo": "Física Universitaria Vol. 1",
+      "autor": "Sears y Zemansky",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 37,
+      "titulo": "Estadística y Probabilidad para Ingeniería",
+      "autor": "Douglas C. Montgomery",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 38,
+      "titulo": "Estructuras de Datos y Algoritmos",
+      "autor": "Mark Allen Weiss",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 39,
+      "titulo": "Advanced Engineering English",
+      "autor": "J. Smith",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 40,
+      "titulo": "Ecuaciones Diferenciales con Aplicaciones",
+      "autor": "Dennis G. Zill",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 41,
+      "titulo": "Física Universitaria Vol. 2 Electromagnetismo",
+      "autor": "Sears y Zemansky",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 42,
+      "titulo": "Ética y Responsabilidad Profesional en Ingeniería",
+      "autor": "P. Valenzuela",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 43,
+      "titulo": "Ciencias Básicas Aplicadas",
+      "autor": "R. Soto",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 44,
+      "titulo": "Termodinámica Cengel 8Ed",
+      "autor": "Yunus A. Cengel",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 45,
+      "titulo": "Electromagnetismo y Ondas",
+      "autor": "David K. Cheng",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 46,
+      "titulo": "Análisis de Circuitos en Ingeniería",
+      "autor": "William H. Hayt",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 47,
+      "titulo": "Dispositivos Electrónicos y Teoría de Circuitos",
+      "autor": "Robert L. Boylestad",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 48,
+      "titulo": "Fe y Razón en la Universidad",
+      "autor": "Juan Pablo II",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 49,
+      "titulo": "Sistemas Lineales y Señales",
+      "autor": "B. P. Lathi",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 50,
+      "titulo": "Circuitos Eléctricos II",
+      "autor": "James W. Nilsson",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 51,
+      "titulo": "Sistemas Digitales Principios y Aplicaciones",
+      "autor": "Ronald J. Tocci",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 52,
+      "titulo": "Investigación de Operaciones y Optimización",
+      "autor": "Hamdy A. Taha",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 53,
+      "titulo": "Métodos Numéricos para Ingenieros",
+      "autor": "Steven C. Chapra",
+      "isbn": "9786071512941",
+      "editorial": "McGraw-Hill",
+      "edicion": "7.ª",
+      "anio": 2015
+    },
+    {
+      "id": 54,
+      "titulo": "Teología y Vida Cristiana",
+      "autor": "C. S. Lewis",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 55,
+      "titulo": "Ingeniería de Control Moderna",
+      "autor": "Katsuhiko Ogata",
+      "isbn": "9788483226605",
+      "editorial": "Pearson",
+      "edicion": "5.ª",
+      "anio": 2010
+    },
+    {
+      "id": 56,
+      "titulo": "Laboratorio de Mediciones Eléctricas",
+      "autor": "H. Cooper",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 57,
+      "titulo": "Procesamiento Digital de Señales",
+      "autor": "John G. Proakis",
+      "isbn": "9788483223475",
+      "editorial": "Pearson Prentice Hall",
+      "edicion": "4.ª",
+      "anio": 2007
+    },
+    {
+      "id": 58,
+      "titulo": "Sistemas de Comunicaciones Electrónicas",
+      "autor": "Wayne Tomasi",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 59,
+      "titulo": "Metodología de la Investigación Científica",
+      "autor": "Roberto Hernández Sampieri",
+      "isbn": "9781456223960",
+      "editorial": "McGraw-Hill",
+      "edicion": "6.ª",
+      "anio": 2014
+    },
+    {
+      "id": 60,
+      "titulo": "Control Automático de Procesos",
+      "autor": "Carlos A. Smith",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 61,
+      "titulo": "Diseño de Circuitos Lógicos Digitales",
+      "autor": "M. Morris Mano",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 62,
+      "titulo": "Organización y Arquitectura de Computadores",
+      "autor": "William Stallings",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 63,
+      "titulo": "Redes de Computadoras",
+      "autor": "Andrew S. Tanenbaum",
+      "isbn": "9786073208178",
+      "editorial": "Pearson",
+      "edicion": "5.ª",
+      "anio": 2012
+    },
+    {
+      "id": 64,
+      "titulo": "Práctica y Formación Inicial en Ingeniería",
+      "autor": "UCM SIBIB",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 65,
+      "titulo": "Certificación Profesional en Redes",
+      "autor": "Cisco Press",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 66,
+      "titulo": "Instrumentación Industrial y Control",
+      "autor": "Antonio Creus Sole",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 67,
+      "titulo": "Microcontroladores PIC y AVR",
+      "autor": "S. Franco",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 68,
+      "titulo": "Economía para Ingenieros",
+      "autor": "G. Blank",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 69,
+      "titulo": "Networking Avanzado y Enrutamiento",
+      "autor": "J. Kurose",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 70,
+      "titulo": "Sistemas Operativos Modernos",
+      "autor": "Silberschatz Galvin",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 71,
+      "titulo": "Certificaciones en TI y Telecom",
+      "autor": "CompTIA",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 72,
+      "titulo": "Electrónica de Potencia: Circuitos y Aplicaciones",
+      "autor": "Muhammad H. Rashid",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 73,
+      "titulo": "Sistemas Embebidos Avanzados",
+      "autor": "E. Lee",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 74,
+      "titulo": "Robótica Industrial y Control",
+      "autor": "Alcérreca",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 75,
+      "titulo": "Formulación y Evaluación de Proyectos de Inversión",
+      "autor": "Nassir Sapag Chain",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 76,
+      "titulo": "Seguridad en Redes y Ciberseguridad",
+      "autor": "William Stallings",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 77,
+      "titulo": "Gestión de Proyectos Tecnológicos",
+      "autor": "PMBOK Guide",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 78,
+      "titulo": "Electivo Avanzado de Sistemas I",
+      "autor": "Autor Varios",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 79,
+      "titulo": "Electivo Avanzado de Sistemas II",
+      "autor": "Autor Varios",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 80,
+      "titulo": "Práctica Profesional de Ingeniería Electrónica",
+      "autor": "Comité UCM",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 81,
+      "titulo": "Tópicos Avanzados de Microelectrónica",
+      "autor": "R. Jaeger",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 82,
+      "titulo": "Diseño de Sistemas en Chip (SoC)",
+      "autor": "J. Bhasker",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 83,
+      "titulo": "Comunicaciones Inalámbricas y Móviles",
+      "autor": "Theodore S. Rappaport",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 84,
+      "titulo": "Antenas y Propagación de Ondas",
+      "autor": "John D. Kraus",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 85,
+      "titulo": "Dispositivos Ópticos y Fotónica",
+      "autor": "B. Saleh",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 86,
+      "titulo": "Ingeniería de la Energía Solar",
+      "autor": "S. Kalogirou",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 87,
+      "titulo": "Convertidores Estáticos de Potencia",
+      "autor": "N. Mohan",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 88,
+      "titulo": "Sistemas de Automatización Industrial",
+      "autor": "P. Sen",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 89,
+      "titulo": "Sensores y Transductores en la Industria",
+      "autor": "R. Pallás",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 90,
+      "titulo": "Inteligencia Artificial Aplicada a la Electrónica",
+      "autor": "Stuart Russell",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 91,
+      "titulo": "Redes de Sensores Inalámbricos",
+      "autor": "F. Zhao",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 92,
+      "titulo": "Procesadores de Señal Digital Avanzados",
+      "autor": "S. Mitra",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 93,
+      "titulo": "Tecnología de Semiconductores de Potencia",
+      "autor": "B. J. Baliga",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 94,
+      "titulo": "Compatibilidad Electromagnética en Circuitos",
+      "autor": "Henry W. Ott",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 95,
+      "titulo": "Fiabilidad y Mantenimiento de Sistemas",
+      "autor": "C. Ebeling",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 96,
+      "titulo": "Sistemas de Alta Tensión y Protecciones",
+      "autor": "E. Kuffel",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 97,
+      "titulo": "Diseño de Circuitos Impresos (PCB)",
+      "autor": "C. Coombs",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 98,
+      "titulo": "Control de Movimiento y Servosistemas",
+      "autor": "A. Hughes",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 99,
+      "titulo": "Teoría de la Información y Codificación",
+      "autor": "Thomas M. Cover",
+      "isbn": "9780471241959",
+      "editorial": "Wiley",
+      "edicion": "2.ª",
+      "anio": 2006
+    },
+    {
+      "id": 100,
+      "titulo": "Propagación Guiada y Fibras Ópticas",
+      "autor": "G. Keiser",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 101,
+      "titulo": "Acústica y Electroacústica Aplicada",
+      "autor": "F. Everest",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 102,
+      "titulo": "Bioingeniería y Electromedicina",
+      "autor": "John G. Webster",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 103,
+      "titulo": "Sistemas Fotovoltaicos y Eólicos",
+      "autor": "J. Twidell",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 104,
+      "titulo": "Automatización con PLC y SCADA",
+      "autor": "J. Boltons",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 105,
+      "titulo": "Diseño de Filtros Activos y Pasivos",
+      "autor": "M. Van Valkenburg",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 106,
+      "titulo": "Instrumentación Biomédica Básica",
+      "autor": "L. Cromwell",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 107,
+      "titulo": "Tecnología RFID y Sistemas de Identificación",
+      "autor": "D. Dobkin",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 108,
+      "titulo": "Redes de Área Local Industrial (Fieldbus)",
+      "autor": "B. Vogel",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 109,
+      "titulo": "Simulación de Circuitos con SPICE",
+      "autor": "P. Tuinenga",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 110,
+      "titulo": "VHDL y Verilog para Diseño Digital",
+      "autor": "J. Bhasker",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 111,
+      "titulo": "Nanotecnología y Nanoelectrónica",
+      "autor": "W. Fahrner",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 112,
+      "titulo": "Sistemas de Navegación por Satélite (GPS/GNSS)",
+      "autor": "B. Hofmann",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 113,
+      "titulo": "Ingeniería de Audio y Sonido Digital",
+      "autor": "R. Rumsey",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 114,
+      "titulo": "Metrología y Calidad en Instrumentación",
+      "autor": "J. Bentley",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 115,
+      "titulo": "Diseño de Sistemas Tolerantes a Fallas",
+      "autor": "D. Pradhan",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 116,
+      "titulo": "Seguridad Eléctrica en Laboratorios de Alta Potencia",
+      "autor": "NFPA 70E",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 117,
+      "titulo": "Sistemas de Control Inteligente y Difuso",
+      "autor": "Kevin J. Passino",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 118,
+      "titulo": "Redes Ópticas de Próxima Generación",
+      "autor": "P. Mukherjee",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 119,
+      "titulo": "Eficiencia Energética en Procesos Industriales",
+      "autor": "J. Thome",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 120,
+      "titulo": "Microelectrónica Analógica",
+      "autor": "Paul R. Gray",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 121,
+      "titulo": "Dispositivos Optoelectrónicos",
+      "autor": "S. Kasap",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 122,
+      "titulo": "Teoría de Redes de Computadores Avanzada",
+      "autor": "L. Peterson",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 123,
+      "titulo": "Sistemas Híbridos de Generación Eléctrica",
+      "autor": "M. Godoy",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    },
+    {
+      "id": 124,
+      "titulo": "Seminario de Título e Innovación Tecnológica",
+      "autor": "Comité ICE UCM",
+      "isbn": null,
+      "editorial": null,
+      "edicion": null,
+      "anio": null
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 3,
+      "nombre": "Jerman Espindola Sandoval",
+      "correo": "jerman.espindola@docentes.ucmreads.test",
+      "rol": "profesor",
+      "carrera_id": 2
+    },
+    {
+      "id": 4,
+      "nombre": "Francisco Phillip Vásquez Iglesias",
+      "correo": "francisco.vasquez@docentes.ucmreads.test",
+      "rol": "profesor",
+      "carrera_id": 2
+    },
+    {
+      "id": 6,
+      "nombre": "Rodrigo Sepúlveda",
+      "correo": "rodrigo.sepulveda@docentes.ucmreads.test",
+      "rol": "profesor",
+      "carrera_id": 2
+    },
+    {
+      "id": 13,
+      "nombre": "Docente Demo Electrónica",
+      "correo": "docente.electronica@docentes.ucmreads.test",
+      "rol": "profesor",
+      "carrera_id": 1
+    },
+    {
+      "id": 1001,
+      "nombre": "Estudiante Demo Informática",
+      "correo": "estudiante.informatica@ucmreads.test",
+      "rol": "estudiante",
+      "carrera_id": 2
+    },
+    {
+      "id": 1002,
+      "nombre": "Estudiante Demo Electrónica",
+      "correo": "estudiante.electronica@ucmreads.test",
+      "rol": "estudiante",
+      "carrera_id": 1
+    }
+  ],
+  "lecturas_ramo": [
+    {
+      "id": 1,
+      "asignatura_codigo": "INF-113",
+      "profesor_id": 3,
+      "libro_id": 1,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 2,
+      "asignatura_codigo": "INF-123",
+      "profesor_id": 3,
+      "libro_id": 2,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 3,
+      "asignatura_codigo": "INF-213",
+      "profesor_id": 3,
+      "libro_id": 3,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 4,
+      "asignatura_codigo": "INF-223",
+      "profesor_id": 3,
+      "libro_id": 4,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 5,
+      "asignatura_codigo": "INF-225",
+      "profesor_id": 3,
+      "libro_id": 5,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 6,
+      "asignatura_codigo": "INF-325",
+      "profesor_id": 3,
+      "libro_id": 6,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 7,
+      "asignatura_codigo": "INF-424",
+      "profesor_id": 3,
+      "libro_id": 7,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 8,
+      "asignatura_codigo": "INF-514",
+      "profesor_id": 3,
+      "libro_id": 8,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 9,
+      "asignatura_codigo": "INF-524",
+      "profesor_id": 3,
+      "libro_id": 9,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 10,
+      "asignatura_codigo": "INF-525",
+      "profesor_id": 3,
+      "libro_id": 10,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 11,
+      "asignatura_codigo": "INF-226",
+      "profesor_id": 4,
+      "libro_id": 11,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 12,
+      "asignatura_codigo": "INF-312",
+      "profesor_id": 4,
+      "libro_id": 12,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 13,
+      "asignatura_codigo": "INF-314",
+      "profesor_id": 4,
+      "libro_id": 13,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 14,
+      "asignatura_codigo": "INF-324",
+      "profesor_id": 4,
+      "libro_id": 14,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 15,
+      "asignatura_codigo": "INF-414",
+      "profesor_id": 4,
+      "libro_id": 15,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 16,
+      "asignatura_codigo": "INF-423",
+      "profesor_id": 4,
+      "libro_id": 16,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 17,
+      "asignatura_codigo": "INF-512",
+      "profesor_id": 4,
+      "libro_id": 17,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 18,
+      "asignatura_codigo": "INF-513",
+      "profesor_id": 4,
+      "libro_id": 18,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 19,
+      "asignatura_codigo": "INF-515",
+      "profesor_id": 4,
+      "libro_id": 19,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 20,
+      "asignatura_codigo": "INF-522",
+      "profesor_id": 4,
+      "libro_id": 20,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 25,
+      "asignatura_codigo": "ICE111",
+      "profesor_id": 6,
+      "libro_id": 25,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 26,
+      "asignatura_codigo": "ICE112",
+      "profesor_id": 13,
+      "libro_id": 26,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 27,
+      "asignatura_codigo": "ICE113",
+      "profesor_id": 6,
+      "libro_id": 27,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 28,
+      "asignatura_codigo": "ICE114",
+      "profesor_id": 13,
+      "libro_id": 28,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 29,
+      "asignatura_codigo": "IFG-100",
+      "profesor_id": 6,
+      "libro_id": 29,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 30,
+      "asignatura_codigo": "ICE121",
+      "profesor_id": 13,
+      "libro_id": 30,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 31,
+      "asignatura_codigo": "ICE122",
+      "profesor_id": 6,
+      "libro_id": 31,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 32,
+      "asignatura_codigo": "ICE123",
+      "profesor_id": 13,
+      "libro_id": 32,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 33,
+      "asignatura_codigo": "ICE124",
+      "profesor_id": 6,
+      "libro_id": 33,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 34,
+      "asignatura_codigo": "IFG-200",
+      "profesor_id": 13,
+      "libro_id": 34,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 35,
+      "asignatura_codigo": "ICE211",
+      "profesor_id": 6,
+      "libro_id": 35,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 36,
+      "asignatura_codigo": "ICE212",
+      "profesor_id": 13,
+      "libro_id": 36,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 37,
+      "asignatura_codigo": "ICE213",
+      "profesor_id": 6,
+      "libro_id": 37,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 38,
+      "asignatura_codigo": "ICE214",
+      "profesor_id": 13,
+      "libro_id": 38,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 39,
+      "asignatura_codigo": "IFG-300",
+      "profesor_id": 6,
+      "libro_id": 39,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 40,
+      "asignatura_codigo": "ICE221",
+      "profesor_id": 13,
+      "libro_id": 40,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 41,
+      "asignatura_codigo": "ICE222",
+      "profesor_id": 6,
+      "libro_id": 41,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 42,
+      "asignatura_codigo": "ICE223",
+      "profesor_id": 13,
+      "libro_id": 42,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 43,
+      "asignatura_codigo": "ICE224",
+      "profesor_id": 6,
+      "libro_id": 43,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 44,
+      "asignatura_codigo": "ICE311",
+      "profesor_id": 13,
+      "libro_id": 44,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 45,
+      "asignatura_codigo": "ICE312",
+      "profesor_id": 6,
+      "libro_id": 45,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 46,
+      "asignatura_codigo": "ICE313",
+      "profesor_id": 13,
+      "libro_id": 46,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 47,
+      "asignatura_codigo": "ICE314",
+      "profesor_id": 6,
+      "libro_id": 47,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 48,
+      "asignatura_codigo": "MFG-114",
+      "profesor_id": 13,
+      "libro_id": 48,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 49,
+      "asignatura_codigo": "ICE321",
+      "profesor_id": 6,
+      "libro_id": 49,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 50,
+      "asignatura_codigo": "ICE322",
+      "profesor_id": 13,
+      "libro_id": 50,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 51,
+      "asignatura_codigo": "ICE323",
+      "profesor_id": 6,
+      "libro_id": 51,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 52,
+      "asignatura_codigo": "ICE324",
+      "profesor_id": 13,
+      "libro_id": 52,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 53,
+      "asignatura_codigo": "ICE325",
+      "profesor_id": 6,
+      "libro_id": 53,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 54,
+      "asignatura_codigo": "MFG-216",
+      "profesor_id": 13,
+      "libro_id": 54,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 55,
+      "asignatura_codigo": "ICE411",
+      "profesor_id": 6,
+      "libro_id": 55,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 56,
+      "asignatura_codigo": "ICE412",
+      "profesor_id": 13,
+      "libro_id": 56,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 57,
+      "asignatura_codigo": "ICE413",
+      "profesor_id": 6,
+      "libro_id": 57,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 58,
+      "asignatura_codigo": "ICE414",
+      "profesor_id": 13,
+      "libro_id": 58,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 59,
+      "asignatura_codigo": "ICE415",
+      "profesor_id": 6,
+      "libro_id": 59,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 60,
+      "asignatura_codigo": "ICE421",
+      "profesor_id": 13,
+      "libro_id": 60,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 61,
+      "asignatura_codigo": "ICE422",
+      "profesor_id": 6,
+      "libro_id": 61,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 62,
+      "asignatura_codigo": "ICE423",
+      "profesor_id": 13,
+      "libro_id": 62,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 63,
+      "asignatura_codigo": "ICE424",
+      "profesor_id": 6,
+      "libro_id": 63,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 64,
+      "asignatura_codigo": "ICE425",
+      "profesor_id": 13,
+      "libro_id": 64,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 65,
+      "asignatura_codigo": "ICE426",
+      "profesor_id": 6,
+      "libro_id": 65,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 66,
+      "asignatura_codigo": "ICE511",
+      "profesor_id": 13,
+      "libro_id": 66,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 67,
+      "asignatura_codigo": "ICE512",
+      "profesor_id": 6,
+      "libro_id": 67,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 68,
+      "asignatura_codigo": "ICE513",
+      "profesor_id": 13,
+      "libro_id": 68,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 69,
+      "asignatura_codigo": "ICE514",
+      "profesor_id": 6,
+      "libro_id": 69,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 70,
+      "asignatura_codigo": "ICE515",
+      "profesor_id": 13,
+      "libro_id": 70,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 71,
+      "asignatura_codigo": "ICE516",
+      "profesor_id": 6,
+      "libro_id": 71,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 72,
+      "asignatura_codigo": "ICE521",
+      "profesor_id": 13,
+      "libro_id": 72,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 73,
+      "asignatura_codigo": "ICE522",
+      "profesor_id": 6,
+      "libro_id": 73,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 74,
+      "asignatura_codigo": "ICE523",
+      "profesor_id": 13,
+      "libro_id": 74,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 75,
+      "asignatura_codigo": "ICE524",
+      "profesor_id": 6,
+      "libro_id": 75,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 76,
+      "asignatura_codigo": "ICE525",
+      "profesor_id": 13,
+      "libro_id": 76,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 77,
+      "asignatura_codigo": "ICE526",
+      "profesor_id": 6,
+      "libro_id": 77,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 78,
+      "asignatura_codigo": "ICE611",
+      "profesor_id": 13,
+      "libro_id": 78,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 79,
+      "asignatura_codigo": "ICE612",
+      "profesor_id": 6,
+      "libro_id": 79,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 80,
+      "asignatura_codigo": "ICE613",
+      "profesor_id": 13,
+      "libro_id": 80,
+      "es_obligatorio": 1
+    },
+    {
+      "id": 81,
+      "asignatura_codigo": "ICE111",
+      "profesor_id": 6,
+      "libro_id": 81,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 82,
+      "asignatura_codigo": "ICE112",
+      "profesor_id": 13,
+      "libro_id": 82,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 83,
+      "asignatura_codigo": "ICE211",
+      "profesor_id": 6,
+      "libro_id": 83,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 84,
+      "asignatura_codigo": "ICE212",
+      "profesor_id": 13,
+      "libro_id": 84,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 85,
+      "asignatura_codigo": "ICE221",
+      "profesor_id": 6,
+      "libro_id": 85,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 86,
+      "asignatura_codigo": "ICE222",
+      "profesor_id": 13,
+      "libro_id": 86,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 87,
+      "asignatura_codigo": "ICE311",
+      "profesor_id": 6,
+      "libro_id": 87,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 88,
+      "asignatura_codigo": "ICE312",
+      "profesor_id": 13,
+      "libro_id": 88,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 89,
+      "asignatura_codigo": "ICE313",
+      "profesor_id": 6,
+      "libro_id": 89,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 90,
+      "asignatura_codigo": "ICE314",
+      "profesor_id": 13,
+      "libro_id": 90,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 91,
+      "asignatura_codigo": "ICE321",
+      "profesor_id": 6,
+      "libro_id": 91,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 92,
+      "asignatura_codigo": "ICE322",
+      "profesor_id": 13,
+      "libro_id": 92,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 93,
+      "asignatura_codigo": "ICE323",
+      "profesor_id": 6,
+      "libro_id": 93,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 94,
+      "asignatura_codigo": "ICE324",
+      "profesor_id": 13,
+      "libro_id": 94,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 95,
+      "asignatura_codigo": "ICE411",
+      "profesor_id": 6,
+      "libro_id": 95,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 96,
+      "asignatura_codigo": "ICE412",
+      "profesor_id": 13,
+      "libro_id": 96,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 97,
+      "asignatura_codigo": "ICE413",
+      "profesor_id": 6,
+      "libro_id": 97,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 98,
+      "asignatura_codigo": "ICE414",
+      "profesor_id": 13,
+      "libro_id": 98,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 99,
+      "asignatura_codigo": "ICE421",
+      "profesor_id": 6,
+      "libro_id": 99,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 100,
+      "asignatura_codigo": "ICE422",
+      "profesor_id": 13,
+      "libro_id": 100,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 101,
+      "asignatura_codigo": "ICE511",
+      "profesor_id": 6,
+      "libro_id": 101,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 102,
+      "asignatura_codigo": "ICE512",
+      "profesor_id": 13,
+      "libro_id": 102,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 103,
+      "asignatura_codigo": "ICE521",
+      "profesor_id": 6,
+      "libro_id": 103,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 104,
+      "asignatura_codigo": "ICE522",
+      "profesor_id": 13,
+      "libro_id": 104,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 105,
+      "asignatura_codigo": "ICE113",
+      "profesor_id": 6,
+      "libro_id": 105,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 106,
+      "asignatura_codigo": "ICE123",
+      "profesor_id": 13,
+      "libro_id": 106,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 107,
+      "asignatura_codigo": "ICE213",
+      "profesor_id": 6,
+      "libro_id": 107,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 108,
+      "asignatura_codigo": "ICE223",
+      "profesor_id": 13,
+      "libro_id": 108,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 109,
+      "asignatura_codigo": "ICE313",
+      "profesor_id": 6,
+      "libro_id": 109,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 110,
+      "asignatura_codigo": "ICE323",
+      "profesor_id": 13,
+      "libro_id": 110,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 111,
+      "asignatura_codigo": "ICE413",
+      "profesor_id": 6,
+      "libro_id": 111,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 112,
+      "asignatura_codigo": "ICE423",
+      "profesor_id": 13,
+      "libro_id": 112,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 113,
+      "asignatura_codigo": "ICE513",
+      "profesor_id": 6,
+      "libro_id": 113,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 114,
+      "asignatura_codigo": "ICE523",
+      "profesor_id": 13,
+      "libro_id": 114,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 115,
+      "asignatura_codigo": "ICE114",
+      "profesor_id": 6,
+      "libro_id": 115,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 116,
+      "asignatura_codigo": "ICE124",
+      "profesor_id": 13,
+      "libro_id": 116,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 117,
+      "asignatura_codigo": "ICE214",
+      "profesor_id": 6,
+      "libro_id": 117,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 118,
+      "asignatura_codigo": "ICE224",
+      "profesor_id": 13,
+      "libro_id": 118,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 119,
+      "asignatura_codigo": "ICE314",
+      "profesor_id": 6,
+      "libro_id": 119,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 120,
+      "asignatura_codigo": "ICE324",
+      "profesor_id": 13,
+      "libro_id": 120,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 121,
+      "asignatura_codigo": "ICE414",
+      "profesor_id": 6,
+      "libro_id": 121,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 122,
+      "asignatura_codigo": "ICE424",
+      "profesor_id": 13,
+      "libro_id": 122,
+      "es_obligatorio": 0
+    },
+    {
+      "id": 123,
+      "asignatura_codigo": "ICE514",
+      "profesor_id": 6,
+      "libro_id": 123,
+      "es_obligatorio": 0
+    }
+  ],
+  "votaciones": [
+    {
+      "lectura_id": 1,
+      "usuario_id": 1001,
+      "puntuacion": 5,
+      "comentario": "Muy claro para preparar el certamen."
+    },
+    {
+      "lectura_id": 2,
+      "usuario_id": 1001,
+      "puntuacion": 4,
+      "comentario": "Buenos ejercicios resueltos."
+    }
+  ]
+}
