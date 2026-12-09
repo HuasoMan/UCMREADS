@@ -55,15 +55,14 @@
     const banner = $('bannerUsuario');
     const u = estado.usuario;
     if (u) {
-      banner.replaceChildren('Conectado: ', el('strong', { textContent: u.nombre }),
-        ' · perfil ' + u.rol + (u.carrera ? ' · ' + u.carrera : ''));
-      const salir = el('button', { type: 'button', className: 'btn btn-sm btn-peligro', textContent: 'Cerrar sesión' });
+      banner.replaceChildren('👤 Conectado: ', el('strong', { textContent: u.nombre }),
+        ' — Perfil ' + u.rol.toUpperCase() + ' (' + (u.carrera || 'General') + ')');
+      const salir = el('button', { type: 'button', className: 'btn-salir', textContent: 'Cerrar Sesión' });
       salir.addEventListener('click', cerrarSesion);
       area.append(salir);
     } else {
-      banner.replaceChildren('Navegando como ', el('strong', { textContent: 'visitante' }),
-        '. Inicia sesión para calificar (estudiantes) o publicar lecturas (docentes).');
-      const entrar = el('button', { type: 'button', className: 'btn btn-sm', textContent: 'Ingresar' });
+      banner.replaceChildren('🌐 Estás navegando como ', el('strong', { textContent: 'Invitado / Visitante Público' }));
+      const entrar = el('button', { type: 'button', className: 'btn-ucm btn-nav', textContent: '🔑 Ingresar' });
       entrar.addEventListener('click', mostrarLogin);
       area.append(entrar);
     }
@@ -142,9 +141,9 @@
       lista.replaceChildren();
       if (!r.items.length) {
         resumen.textContent = '';
-        const vacio = el('div', { className: 'card' },
+        const vacio = el('div', { className: 'card card-vacia' },
           el('p', { textContent: 'No se encontraron lecturas para este criterio.' }));
-        const limpiar = el('button', { type: 'button', className: 'btn btn-auto btn-secundario', textContent: 'Limpiar filtros' });
+        const limpiar = el('button', { type: 'button', className: 'btn-ucm btn-secundario btn-filtrar', textContent: 'Limpiar filtros' });
         limpiar.addEventListener('click', limpiarFiltros);
         vacio.append(limpiar);
         lista.append(vacio);
@@ -160,29 +159,42 @@
 
   function tarjeta(item) {
     const n = $('tplTarjeta').content.firstElementChild.cloneNode(true);
-    n.querySelector('.card-titulo').textContent = item.titulo;
-    n.querySelector('.tag-carrera').textContent = item.carreras + (item.semestre ? ' · Sem. ' + item.semestre : '');
+    n.querySelector('.card-titulo').textContent = '📘 ' + item.titulo;
+    n.querySelector('.tag-carrera').textContent = '🎓 ' + item.carreras;
     const tipo = n.querySelector('.tag-tipo');
-    tipo.textContent = item.esObligatorio ? 'Obligatoria' : 'Complementaria';
-    tipo.classList.add(item.esObligatorio ? 'tag-obligatoria' : 'tag-complementaria');
+    tipo.textContent = item.esObligatorio ? '📕 Obligatorio' : '📘 Complementario';
+    tipo.className = item.esObligatorio ? 'tag-obligatorio' : 'tag-complementario';
     n.querySelector('.c-autor').textContent = item.autor;
-    n.querySelector('.c-asignatura').textContent = item.codigo + ' · ' + item.asignatura;
     n.querySelector('.c-profesor').textContent = item.profesor;
-    n.querySelector('.c-votos').textContent = item.totalVotos
-      ? 'Valoración: ' + item.promedioVotos + ' / 5 (' + item.totalVotos + ' voto/s)'
-      : 'Sin valoraciones aún';
+    n.querySelector('.c-asignatura').replaceChildren(el('strong', { textContent: 'Asignatura:' }),
+      ' ' + item.asignatura + ' (' + item.codigo + ')' + (item.semestre ? ' — Semestre ' + item.semestre : ''));
+    n.querySelector('.c-votos').textContent = '⭐ ' + Number(item.promedioVotos || 0).toFixed(1)
+      + ' (' + item.totalVotos + ' votos)';
     n.querySelector('.btn-ficha').addEventListener('click', () => abrirFicha(item.libroId));
 
     const u = estado.usuario;
+    const aviso = n.querySelector('.aviso-voto');
     if (u && u.rol === 'profesor') {
       const b = n.querySelector('.btn-eliminar');
       b.classList.remove('hidden');
       b.addEventListener('click', () => eliminarLectura(item));
     }
     if (u && u.rol === 'estudiante') {
-      const f = n.querySelector('.voto-box');
-      f.classList.remove('hidden');
-      f.addEventListener('submit', (ev) => votar(ev, item, f));
+      const carreras = String(item.carreras || '').split(', ');
+      if (!u.carrera || carreras.includes(u.carrera)) {
+        const f = n.querySelector('.voto-box');
+        f.classList.remove('hidden');
+        f.addEventListener('submit', (ev) => votar(ev, item, f));
+      } else {
+        aviso.textContent = '🔒 No puedes calificar este texto porque pertenece a otra carrera.';
+        aviso.classList.add('bloqueado');
+        aviso.classList.remove('hidden');
+      }
+    } else if (!u) {
+      const enlace = el('a', { href: '#', textContent: 'Inicia sesión como estudiante' });
+      enlace.addEventListener('click', (e) => { e.preventDefault(); mostrarLogin(); });
+      aviso.replaceChildren('🔒 ', enlace, ' para calificar este texto.');
+      aviso.classList.remove('hidden');
     }
     return n;
   }
@@ -193,7 +205,7 @@
     const paginas = Math.ceil(r.total / r.pageSize);
     if (paginas <= 1) return;
     const boton = (texto, destino, deshabilitado) => {
-      const b = el('button', { type: 'button', className: 'btn btn-auto btn-secundario', textContent: texto, disabled: deshabilitado });
+      const b = el('button', { type: 'button', className: 'btn-ucm btn-secundario', textContent: texto, disabled: deshabilitado });
       b.addEventListener('click', () => { estado.page = destino; cargarLecturas(); window.scrollTo(0, 0); });
       return b;
     };
@@ -246,7 +258,7 @@
   async function votar(ev, item, form) {
     ev.preventDefault();
     try {
-      await api('/votos', {
+      const r = await api('/votos', {
         method: 'POST',
         body: {
           lecturaId: item.lecturaId,
@@ -254,6 +266,7 @@
           comentario: form.querySelector('.voto-comentario').value.trim() || undefined,
         },
       });
+      alert((r && r.mensaje) || 'Voto registrado.');
       cargarLecturas();
     } catch (e) {
       alert(e.message);
@@ -261,7 +274,7 @@
   }
 
   async function eliminarLectura(item) {
-    if (!confirm('¿Retirar "' + item.titulo + '" de ' + item.asignatura + '?')) return;
+    if (!confirm('¿Eliminar "' + item.titulo + '" de la malla de ' + item.asignatura + '?')) return;
     try {
       await api('/lecturas/' + item.lecturaId, { method: 'DELETE' });
       cargarLecturas();
@@ -332,6 +345,7 @@
   function enlazar() {
     $('formLogin').addEventListener('submit', procesarLogin);
     $('btnCancelarLogin').addEventListener('click', ocultarLogin);
+    $('btnIngresar').addEventListener('click', mostrarLogin);
     $('formFiltros').addEventListener('submit', (e) => { e.preventDefault(); estado.page = 1; cargarLecturas(); });
     $('selectCarrera').addEventListener('change', () => { estado.page = 1; cargarLecturas(); });
     $('selectSemestre').addEventListener('change', () => { estado.page = 1; cargarLecturas(); });

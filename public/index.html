@@ -3,103 +3,104 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UCM Reads · Bibliografía por asignatura</title>
+  <title>UCMREADS - Portal Bibliográfico Institucional</title>
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-  <header class="navbar">
-    <div class="navbar-brand">UCM<span>Reads</span> <small>Bibliografía por carrera y asignatura</small></div>
-    <div id="areaSesion">
-      <button id="btnIngresar" class="btn btn-sm" type="button">Ingresar</button>
-    </div>
-  </header>
-
-  <!-- Inicio de sesión -->
+  <!-- VISTA DE LOGIN -->
   <div id="vistaLogin" class="login-container hidden" role="dialog" aria-modal="true" aria-labelledby="tituloLogin">
     <form id="formLogin" class="login-box" novalidate>
-      <h2 id="tituloLogin">UCM<span>Reads</span></h2>
-      <p>Ingresa con una cuenta de demostración (ver README).</p>
+      <h2 id="tituloLogin">Ucm<span>Virtual</span></h2>
+      <p>Inicia sesión con tu cuenta institucional</p>
       <div class="form-group">
-        <label for="emailLogin">Correo</label>
-        <input type="email" id="emailLogin" autocomplete="username" required>
+        <label for="emailLogin" class="sr-only">Correo institucional</label>
+        <input type="email" id="emailLogin" placeholder="Correo institucional" autocomplete="username" required>
       </div>
       <div class="form-group">
-        <label for="passLogin">Contraseña</label>
-        <input type="password" id="passLogin" autocomplete="current-password" required>
+        <label for="passLogin" class="sr-only">Contraseña</label>
+        <input type="password" id="passLogin" placeholder="Contraseña" autocomplete="current-password" required>
       </div>
       <p id="errorLogin" class="mensaje-error" role="alert"></p>
-      <button class="btn" type="submit">Acceder</button>
-      <button id="btnCancelarLogin" class="btn-link" type="button">Volver al catálogo</button>
+      <button class="btn-ucm" type="submit">Acceder</button>
+      <button id="btnCancelarLogin" class="btn-link" type="button">← Volver al catálogo público</button>
     </form>
   </div>
 
-  <main id="contenido" class="main-container">
-    <div class="user-banner" id="bannerUsuario">Navegando como <strong>visitante</strong>. Inicia sesión para calificar (estudiantes) o publicar lecturas (docentes).</div>
+  <!-- VISTA PRINCIPAL PÚBLICA -->
+  <div id="vistaApp">
+    <header class="navbar">
+      <div class="navbar-brand">UCM<span>Reads</span> <small>Portal Académico Público</small></div>
+      <div id="areaSesion">
+        <button id="btnIngresar" class="btn-ucm btn-nav" type="button">🔑 Ingresar</button>
+      </div>
+    </header>
 
-    <!-- Panel docente -->
-    <section id="panelProfesor" class="panel hidden" aria-labelledby="tituloPanelDocente">
-      <h2 id="tituloPanelDocente">Publicar una lectura</h2>
-      <form id="formLectura" novalidate>
-        <div class="form-row">
-          <div class="form-group grow-2"><label for="addTitulo">Título *</label><input type="text" id="addTitulo" maxlength="255" required></div>
-          <div class="form-group"><label for="addAutor">Autor *</label><input type="text" id="addAutor" maxlength="150" required></div>
-        </div>
-        <div class="form-row">
-          <div class="form-group grow-2 relativo">
-            <label for="inputAsignaturaDocente">Asignatura * (escribe para buscar)</label>
-            <input type="text" id="inputAsignaturaDocente" placeholder="Ej: Cálculo, ICE112" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugerenciasAsignaturas" required>
-            <input type="hidden" id="addRamoCodigo">
-            <ul id="sugerenciasAsignaturas" class="autocomplete-suggestions hidden" role="listbox"></ul>
-          </div>
-          <div class="form-group">
-            <label for="addObligatorio">Tipo</label>
-            <select id="addObligatorio"><option value="1">Obligatoria</option><option value="0">Complementaria</option></select>
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="form-group"><label for="addIsbn">ISBN</label><input type="text" id="addIsbn" maxlength="20" inputmode="numeric"></div>
-          <div class="form-group"><label for="addEditorial">Editorial</label><input type="text" id="addEditorial" maxlength="120"></div>
-          <div class="form-group"><label for="addEdicion">Edición</label><input type="text" id="addEdicion" maxlength="20"></div>
-          <div class="form-group"><label for="addAnio">Año</label><input type="number" id="addAnio" min="1450" max="2100"></div>
-        </div>
-        <p class="nota">UCM Reads es un catálogo descriptivo: no aloja ni enlaza archivos (ADR-01).</p>
-        <p id="mensajeLectura" role="status"></p>
-        <button class="btn btn-exito" type="submit">Publicar lectura</button>
-      </form>
-    </section>
+    <main id="contenido" class="main-container">
+      <div class="user-banner" id="bannerUsuario">🌐 Estás navegando como <strong>Invitado / Visitante Público</strong></div>
 
-    <!-- Búsqueda -->
-    <section class="panel" aria-labelledby="tituloFiltros">
-      <h2 id="tituloFiltros">Buscar bibliografía</h2>
-      <form id="formFiltros" novalidate>
-        <div class="form-row">
-          <div class="form-group grow-2">
-            <label for="selectCarrera">Carrera</label>
-            <select id="selectCarrera"><option value="">Todas las carreras</option></select>
+      <!-- PANEL EXCLUSIVO DEL PROFESOR -->
+      <section id="panelProfesor" class="panel hidden" aria-labelledby="tituloPanelDocente">
+        <h3 id="tituloPanelDocente">⚙️ Panel de Gestión Docente: Publicar Lecturas</h3>
+        <form id="formLectura" novalidate>
+          <div class="form-row">
+            <div class="form-group grow-2"><label for="addTitulo">Título</label><input type="text" id="addTitulo" maxlength="255" required></div>
+            <div class="form-group"><label for="addAutor">Autor</label><input type="text" id="addAutor" maxlength="150" required></div>
           </div>
-          <div class="form-group">
-            <label for="selectSemestre">Semestre</label>
-            <select id="selectSemestre"><option value="">Todos</option></select>
+          <div class="form-row">
+            <div class="form-group grow-2 relativo">
+              <label for="inputAsignaturaDocente">Asignatura (Escribe para buscar...)</label>
+              <input type="text" id="inputAsignaturaDocente" placeholder="Ej: Cálculo, ICE112..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugerenciasAsignaturas" required>
+              <input type="hidden" id="addRamoCodigo">
+              <ul id="sugerenciasAsignaturas" class="autocomplete-suggestions hidden" role="listbox"></ul>
+            </div>
+            <div class="form-group">
+              <label for="addObligatorio">Carácter</label>
+              <select id="addObligatorio"><option value="1">📕 Obligatorio</option><option value="0">📘 Complementario</option></select>
+            </div>
           </div>
-        </div>
-        <div class="form-row">
-          <div class="form-group"><label for="inputQ">Texto libre</label><input type="search" id="inputQ" placeholder="Título, autor, asignatura, código o docente" maxlength="100"></div>
-          <div class="form-group"><label for="inputAsignatura">Asignatura o código</label><input type="search" id="inputAsignatura" maxlength="100"></div>
-          <div class="form-group"><label for="inputProfesor">Docente</label><input type="search" id="inputProfesor" maxlength="100"></div>
-        </div>
-        <div class="acciones">
-          <button class="btn btn-auto" type="submit">Buscar</button>
-          <button id="btnLimpiar" class="btn btn-auto btn-secundario" type="button">Limpiar filtros</button>
-        </div>
-      </form>
-    </section>
+          <div class="form-row">
+            <div class="form-group"><label for="addIsbn">ISBN</label><input type="text" id="addIsbn" maxlength="20" inputmode="numeric"></div>
+            <div class="form-group"><label for="addEditorial">Editorial</label><input type="text" id="addEditorial" maxlength="120"></div>
+            <div class="form-group"><label for="addEdicion">Edición</label><input type="text" id="addEdicion" maxlength="20"></div>
+            <div class="form-group"><label for="addAnio">Año</label><input type="number" id="addAnio" min="1450" max="2100"></div>
+          </div>
+          <p id="mensajeLectura" role="status"></p>
+          <button class="btn-ucm btn-exito" type="submit">Indexar Texto Académico</button>
+        </form>
+      </section>
 
-    <p id="resumenResultados" class="resumen" role="status" aria-live="polite"></p>
-    <div id="listaLecturas"></div>
-    <nav id="paginacion" class="paginacion" aria-label="Paginación"></nav>
-  </main>
+      <!-- BUSCADOR CON FILTRO DE CARRERA Y RAMO -->
+      <section class="panel" aria-labelledby="tituloFiltros">
+        <h3 id="tituloFiltros">🔍 Filtros de Consulta Curricular</h3>
+        <form id="formFiltros" novalidate>
+          <div class="filtros-fila">
+            <label for="selectCarrera" class="sr-only">Carrera</label>
+            <select id="selectCarrera" class="filtro filtro-carrera"><option value="">Todas las Carreras</option></select>
+            <label for="selectSemestre" class="sr-only">Semestre</label>
+            <select id="selectSemestre" class="filtro filtro-semestre"><option value="">Todos los Semestres</option></select>
+          </div>
+          <div class="filtros-fila">
+            <label for="inputQ" class="sr-only">Título o autor</label>
+            <input type="search" id="inputQ" class="filtro" placeholder="Buscar por título o autor..." maxlength="100">
+            <label for="inputAsignatura" class="sr-only">Asignatura o código</label>
+            <input type="search" id="inputAsignatura" class="filtro" placeholder="Buscar por asignatura o código..." maxlength="100">
+            <label for="inputProfesor" class="sr-only">Docente</label>
+            <input type="search" id="inputProfesor" class="filtro" placeholder="Buscar por docente (Ej: Jerman)..." maxlength="100">
+          </div>
+          <div class="filtros-acciones">
+            <button class="btn-ucm btn-filtrar" type="submit">Filtrar</button>
+            <button id="btnLimpiar" class="btn-ucm btn-secundario btn-filtrar" type="button">Limpiar filtros</button>
+          </div>
+        </form>
+      </section>
+
+      <p id="resumenResultados" class="resumen" role="status" aria-live="polite"></p>
+      <div id="listaLecturas"></div>
+      <nav id="paginacion" class="paginacion" aria-label="Paginación"></nav>
+    </main>
+  </div>
 
   <!-- Ficha del libro -->
   <div id="vistaFicha" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="fichaTitulo">
@@ -111,23 +112,28 @@
 
   <template id="tplTarjeta">
     <article class="card">
-      <h3 class="card-titulo"></h3>
-      <div class="etiquetas"><span class="tag tag-carrera"></span><span class="tag tag-tipo"></span></div>
-      <p><strong>Autor:</strong> <span class="c-autor"></span></p>
-      <p><strong>Asignatura:</strong> <span class="c-asignatura"></span></p>
-      <p><strong>Docente:</strong> <span class="c-profesor"></span></p>
-      <p class="c-votos"></p>
+      <div class="card-cabecera">
+        <div>
+          <span class="tag-carrera"></span>
+          <h3 class="card-titulo"></h3>
+        </div>
+        <div><span class="tag-tipo"></span></div>
+      </div>
+      <p><strong>Autor:</strong> <span class="c-autor"></span> | <strong>Docente:</strong> <span class="c-profesor"></span></p>
+      <p class="c-asignatura"></p>
+      <div class="c-votos-fila"><span class="c-votos"></span></div>
+      <p class="c-sibib">⚠️ Material físico. Buscar en: <a href="https://sibib.ucm.cl" target="_blank" rel="noopener">Catálogo SIBIB UCM →</a></p>
       <div class="card-acciones">
-        <button class="btn btn-auto btn-ficha" type="button">Ver ficha</button>
-        <button class="btn btn-auto btn-peligro btn-eliminar hidden" type="button">Retirar</button>
+        <button class="btn-ucm btn-ficha" type="button">📄 Ver ficha</button>
+        <button class="btn-eliminar hidden" type="button">🗑️ Eliminar</button>
       </div>
       <form class="voto-box hidden" novalidate>
-        <label>Calificación
-          <select class="voto-puntuacion"><option value="5">5 · Excelente</option><option value="4">4 · Buena</option><option value="3">3 · Regular</option><option value="2">2 · Mala</option><option value="1">1 · Muy mala</option></select>
-        </label>
-        <label class="grow-2">Comentario <input type="text" class="voto-comentario" maxlength="500"></label>
-        <button class="btn btn-auto" type="submit">Calificar</button>
+        <strong>Calificar:</strong>
+        <select class="voto-puntuacion" aria-label="Puntuación de 1 a 5"><option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option></select>
+        <input type="text" class="voto-comentario" placeholder="Opinión..." aria-label="Opinión" maxlength="500">
+        <button class="btn-ucm btn-votar" type="submit">Votar</button>
       </form>
+      <p class="aviso-voto hidden"></p>
     </article>
   </template>
 
