@@ -1,0 +1,213 @@
+openapi: 3.0.3
+info:
+  title: UCM Reads API
+  version: 0.2.0
+  description: |
+    Catálogo de bibliografía por carrera y asignatura. Solo acepta `application/json`;
+    otros tipos de contenido responden 415. Las rutas también están disponibles con el alias `/api`.
+servers:
+  - url: /api/v1
+components:
+  securitySchemes:
+    bearer:
+      type: http
+      scheme: bearer
+  schemas:
+    Error:
+      type: object
+      properties: { error: { type: string } }
+      required: [error]
+    Usuario:
+      type: object
+      properties:
+        id: { type: integer }
+        nombre: { type: string }
+        rol: { type: string, enum: [estudiante, profesor] }
+        carreraId: { type: integer, nullable: true }
+        carrera: { type: string, nullable: true }
+    Lectura:
+      type: object
+      properties:
+        lecturaId: { type: integer }
+        libroId: { type: integer }
+        titulo: { type: string }
+        autor: { type: string }
+        profesor: { type: string }
+        codigo: { type: string }
+        asignatura: { type: string }
+        esObligatorio: { type: boolean }
+        carreras: { type: string }
+        semestre: { type: string, nullable: true }
+        promedioVotos: { type: number, nullable: true }
+        totalVotos: { type: integer }
+    Disponibilidad:
+      type: object
+      properties:
+        estado: { type: string, enum: [verificada, sin_registro, no_verificada] }
+        origen: { type: string, enum: [simulado, sibib] }
+        total: { type: integer }
+        disponibles: { type: integer }
+        mensaje: { type: string }
+      required: [estado, origen, mensaje]
+    Ficha:
+      type: object
+      properties:
+        id: { type: integer }
+        titulo: { type: string }
+        autor: { type: string }
+        isbn: { type: string, nullable: true }
+        editorial: { type: string, nullable: true }
+        edicion: { type: string, nullable: true }
+        anio: { type: integer, nullable: true }
+        usos:
+          type: array
+          items:
+            type: object
+            properties:
+              lecturaId: { type: integer }
+              codigo: { type: string }
+              asignatura: { type: string }
+              profesor: { type: string }
+              esObligatorio: { type: boolean }
+              carreras: { type: string }
+        disponibilidad: { $ref: '#/components/schemas/Disponibilidad' }
+  responses:
+    E400: { description: Entrada inválida, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+    E401: { description: Sin sesión, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+    E403: { description: Rol no autorizado, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+    E404: { description: No encontrado, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+    E415: { description: Tipo de contenido no soportado, content: { application/json: { schema: { $ref: '#/components/schemas/Error' } } } }
+paths:
+  /login:
+    post:
+      summary: Iniciar sesión
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [correo, contrasenia]
+              properties: { correo: { type: string }, contrasenia: { type: string } }
+      responses:
+        '200':
+          description: Sesión creada (nunca incluye la contraseña ni su hash)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties: { token: { type: string }, usuario: { $ref: '#/components/schemas/Usuario' } }
+        '400': { $ref: '#/components/responses/E400' }
+        '401': { $ref: '#/components/responses/E401' }
+        '415': { $ref: '#/components/responses/E415' }
+  /logout:
+    post:
+      summary: Cerrar sesión
+      security: [{ bearer: [] }]
+      responses: { '200': { description: OK }, '401': { $ref: '#/components/responses/E401' } }
+  /carreras:
+    get:
+      summary: Carreras disponibles
+      responses:
+        '200':
+          description: Lista de carreras
+          content: { application/json: { schema: { type: array, items: { type: object, properties: { id: { type: integer }, nombre: { type: string } } } } } }
+  /asignaturas:
+    get:
+      summary: Asignaturas, opcionalmente filtradas por carrera
+      parameters:
+        - { name: carreraId, in: query, schema: { type: integer, minimum: 1 } }
+      responses:
+        '200': { description: Lista de asignaturas }
+        '400': { $ref: '#/components/responses/E400' }
+  /libros:
+    get:
+      summary: Buscar lecturas (paginado)
+      parameters:
+        - { name: carreraId, in: query, schema: { type: integer, minimum: 1 } }
+        - { name: semestre, in: query, schema: { type: string, pattern: '^(I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII)$' } }
+        - { name: asignatura, in: query, description: Nombre o código, schema: { type: string, maxLength: 100 } }
+        - { name: profesor, in: query, schema: { type: string, maxLength: 100 } }
+        - { name: q, in: query, description: Título, autor, asignatura, código o docente, schema: { type: string, maxLength: 100 } }
+        - { name: page, in: query, schema: { type: integer, minimum: 1, default: 1 } }
+        - { name: pageSize, in: query, schema: { type: integer, minimum: 1, maximum: 50, default: 20 } }
+      responses:
+        '200':
+          description: Página de resultados
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  total: { type: integer }
+                  page: { type: integer }
+                  pageSize: { type: integer }
+                  items: { type: array, items: { $ref: '#/components/schemas/Lectura' } }
+        '400': { $ref: '#/components/responses/E400' }
+  /libros/{id}:
+    get:
+      summary: Ficha del libro con disponibilidad (AC-02, AC-04, AC-06, AC-07)
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      responses:
+        '200': { description: Ficha, content: { application/json: { schema: { $ref: '#/components/schemas/Ficha' } } } }
+        '400': { $ref: '#/components/responses/E400' }
+        '404': { $ref: '#/components/responses/E404' }
+  /lecturas:
+    post:
+      summary: Publicar una lectura (rol profesor; el docente se toma de la sesión)
+      security: [{ bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [titulo, autor, asignaturaCodigo]
+              properties:
+                titulo: { type: string, maxLength: 255 }
+                autor: { type: string, maxLength: 150 }
+                asignaturaCodigo: { type: string, maxLength: 15 }
+                esObligatorio: { type: boolean, default: true }
+                isbn: { type: string, description: ISBN-10 o ISBN-13 }
+                editorial: { type: string, maxLength: 120 }
+                edicion: { type: string, maxLength: 20 }
+                anio: { type: integer }
+      responses:
+        '201': { description: Creada, content: { application/json: { schema: { type: object, properties: { lecturaId: { type: integer }, libroId: { type: integer } } } } } }
+        '400': { $ref: '#/components/responses/E400' }
+        '401': { $ref: '#/components/responses/E401' }
+        '403': { $ref: '#/components/responses/E403' }
+        '415': { $ref: '#/components/responses/E415' }
+  /lecturas/{id}:
+    delete:
+      summary: Retirar una lectura (rol profesor)
+      security: [{ bearer: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer } }
+      responses:
+        '200': { description: Eliminada }
+        '401': { $ref: '#/components/responses/E401' }
+        '403': { $ref: '#/components/responses/E403' }
+        '404': { $ref: '#/components/responses/E404' }
+  /votos:
+    post:
+      summary: Calificar una lectura de la propia carrera (rol estudiante)
+      security: [{ bearer: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [lecturaId, puntuacion]
+              properties:
+                lecturaId: { type: integer }
+                puntuacion: { type: integer, minimum: 1, maximum: 5 }
+                comentario: { type: string, maxLength: 500 }
+      responses:
+        '200': { description: Voto registrado o actualizado }
+        '400': { $ref: '#/components/responses/E400' }
+        '401': { $ref: '#/components/responses/E401' }
+        '403': { $ref: '#/components/responses/E403' }
+        '404': { $ref: '#/components/responses/E404' }

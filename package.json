@@ -1,18 +1,44 @@
 {
-  "name": "ucmreads-backend",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "name": "ucmreads",
+  "version": "0.2.0",
+  "description": "Catálogo de bibliografía por carrera, asignatura y docente de la UCM, con disponibilidad de biblioteca.",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=20"
   },
-  "keywords": [],
-  "author": "",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:migrate": "node src/db/migrate.js",
+    "db:seed": "node src/db/seed.js",
+    "setup": "npm run db:migrate && npm run db:seed",
+    "test": "jest --runInBand",
+    "test:regression": "jest --runInBand tests/regression",
+    "test:unit": "jest tests/unit",
+    "lint": "eslint .",
+    "perf": "npx --yes artillery@2 run perf/catalogo.yml --output docs/evidencias/artillery.json"
+  },
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "cors": "^2.8.6",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
     "express": "^5.2.1",
-    "mysql2": "^3.24.4"
+    "mysql2": "^3.15.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "globalSetup": "<rootDir>/tests/helpers/globalSetup.js",
+    "setupFiles": ["<rootDir>/tests/helpers/env.js"],
+    "testTimeout": 20000
   }
 }

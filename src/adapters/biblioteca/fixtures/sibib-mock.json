@@ -1,0 +1,65 @@
+{
+  "_nota": "Ejemplares simulados por ISBN (ADR-02). Un ISBN ausente responde sin_registro.",
+  "ejemplares": {
+    "9781133187790": {
+      "total": 2,
+      "disponibles": 0
+    },
+    "9780672324536": {
+      "total": 4,
+      "disponibles": 3
+    },
+    "9780201633610": {
+      "total": 1,
+      "disponibles": 1
+    },
+    "9780133943030": {
+      "total": 4,
+      "disponibles": 4
+    },
+    "9780135974445": {
+      "total": 1,
+      "disponibles": 1
+    },
+    "9780132350884": {
+      "total": 2,
+      "disponibles": 0
+    },
+    "9780134444284": {
+      "total": 3,
+      "disponibles": 3
+    },
+    "9788478290857": {
+      "total": 3,
+      "disponibles": 2
+    },
+    "9780070428072": {
+      "total": 1,
+      "disponibles": 1
+    },
+    "9780132392273": {
+      "total": 4,
+      "disponibles": 4
+    },
+    "9786071512941": {
+      "total": 2,
+      "disponibles": 0
+    },
+    "9788483226605": {
+      "total": 4,
+      "disponibles": 2
+    },
+    "9788483223475": {
+      "total": 2,
+      "disponibles": 2
+    },
+    "9781456223960": {
+      "total": 4,
+      "disponibles": 3
+    },
+    "9786073208178": {
+      "total": 4,
+      "disponibles": 2
+    }
+  }
+}

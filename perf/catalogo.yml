@@ -1,0 +1,28 @@
+# RNF-REN-01: 30 usuarios concurrentes durante 60 s sobre GET /api/v1/libros con filtros combinados.
+# Umbral: p95 <= 1,5 s y 0 % de errores. Uso: npm start (en otra terminal) y luego npm run perf
+config:
+  target: "http://localhost:3000" # otro puerto: npx artillery run --target http://localhost:PUERTO perf/catalogo.yml
+  phases:
+    - duration: 60
+      arrivalRate: 30
+      maxVusers: 30
+      name: "30 usuarios concurrentes, 60 s"
+  ensure:
+    thresholds:
+      - http.response_time.p95: 1500
+    maxErrorRate: 0
+  variables:
+    filtro:
+      - "carreraId=1&semestre=I"
+      - "carreraId=2&asignatura=INF"
+      - "q=Stallings"
+      - "profesor=Jerman&carreraId=2"
+      - "asignatura=IFG-100"
+      - "carreraId=1&page=2&pageSize=10"
+scenarios:
+  - name: "Búsqueda con filtros y ficha"
+    flow:
+      - get:
+          url: "/api/v1/libros?{{ filtro }}"
+      - get:
+          url: "/api/v1/libros/1"
